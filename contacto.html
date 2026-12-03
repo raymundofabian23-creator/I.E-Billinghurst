@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctenos · I.E. Guillermo E. Billinghurst</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/png" href="assets/img/logo.png">
+</head>
+<body>
+<header class="site-header is-scrolled" id="siteHeader">
+    <div class="nav-sticky">
+        <div class="brand-bar">
+            <div class="container d-flex align-items-center justify-content-between">
+                <a class="brand-link d-flex align-items-center gap-2" href="index.html">
+                    <img src="assets/img/logo.png" alt="Escudo institucional" class="brand-logo">
+                    <span class="brand-text">I.E. Guillermo E. Billinghurst</span>
+                </a>
+                <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavSticky" aria-controls="mainNavSticky" aria-expanded="false" aria-label="Menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+        </div>
+        <nav class="menu-bar navbar navbar-expand-lg navbar-dark p-0">
+            <div class="container">
+                <div class="collapse navbar-collapse" id="mainNavSticky">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="index.html#nosotros" role="button" data-bs-toggle="dropdown" aria-expanded="false">Nosotros</a>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="pages/quienes-somos.html">¿Quiénes somos?</a></li>
+                                <li><a class="dropdown-item" href="pages/vision-mision.html">Visión y Misión</a></li>
+                                <li><a class="dropdown-item" href="pages/ubicacion.html">Ubicación</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="index.html#infraestructura">Infraestructura</a></li>
+                        <li class="nav-item"><a class="nav-link" href="index.html#noticias">Servicios</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#academicaMenu" id="academicaToggle" role="button" data-bs-toggle="dropdown" aria-expanded="false" aria-controls="academicaMenu">Área académica</a>
+                            <ul class="dropdown-menu dropdown-menu-end" id="academicaMenu" aria-labelledby="academicaToggle">
+                                <li><a class="dropdown-item" href="pages/area-academica.html#area-administrativa">Área Administrativa</a></li>
+                                <li><a class="dropdown-item" href="pages/cursos-academicos.html">Cursos académicos</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link is-active" href="contacto.html">Contáctenos</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<main class="contacto-page">
+    <section class="contacto-block" id="contacto">
+        <div class="container">
+            <div class="contacto-hero reveal">
+                <p class="contacto-kicker">Comunícate con nosotros</p>
+                <h1>Estamos para ayudarte</h1>
+                <p>En la I.E. Guillermo E. Billinghurst valoramos la comunicación con estudiantes, familias y comunidad para responder con rapidez y cordialidad.</p>
+            </div>
+
+            <div class="contacto-layout">
+                <form class="contacto-form" id="contactoForm" action="#" method="post" novalidate>
+                    <div class="contact-field">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required autocomplete="name">
+                    </div>
+                    <div class="contact-field">
+                        <label for="correo">Correo</label>
+                        <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required autocomplete="email">
+                    </div>
+                    <div class="contact-field">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="987 654 321" autocomplete="tel">
+                    </div>
+                    <div class="contact-field">
+                        <label for="asunto">Asunto</label>
+                        <input type="text" id="asunto" name="asunto" placeholder="Consulta, solicitud o comentario" required>
+                    </div>
+                    <div class="contact-field">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                    </div>
+                    <button class="contacto-enviar" type="submit">Enviar mensaje</button>
+                    <p class="contacto-status" id="contactoStatus" hidden aria-live="polite"></p>
+                </form>
+
+                <aside class="contacto-info">
+                    <div class="contacto-info-card">
+                        <h2>Información de contacto</h2>
+                        <ul class="contacto-list">
+                            <li>
+                                <span class="contacto-icon"><i class="bi bi-geo-alt-fill"></i></span>
+                                <div>
+                                    <strong>Ubicación</strong>
+                                    <p>Av. Miramar 595, Barranca 15169</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="contacto-icon"><i class="bi bi-clock-fill"></i></span>
+                                <div>
+                                    <strong>Horario de atención</strong>
+                                    <p>8:00 a.m. a 12:45 p.m.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="contacto-icon"><i class="bi bi-telephone-fill"></i></span>
+                                <div>
+                                    <strong>Teléfono</strong>
+                                    <p><a href="tel:987654321">(01) 3 033 300</a></p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="contacto-icon"><i class="bi bi-envelope-fill"></i></span>
+                                <div>
+                                    <strong>Correo</strong>
+                                    <p><a href="mailto:contacto@iebillinghurst.edu.pe">contacto@iebillinghurst.edu.pe</a></p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+
+            <div class="contacto-redes">
+                <a href="https://wa.me/51987654321" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                <a href="https://www.facebook.com/i.e.guillermo.billinghurst?locale=es_LA" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+            </div>
+
+            <div class="contacto-mapa">
+                <iframe
+                    src="https://www.google.com/maps?q=Av%20Miramar%20595%20Barranca%2015169&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Mapa de la I.E. Guillermo E. Billinghurst">
+                </iframe>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-main">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="assets/img/logo.png" alt="Escudo I.E. Guillermo E. Billinghurst" class="footer-logo">
+                    <p>I.E. Guillermo E. Billinghurst</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contactanos:</h3>
+                    <ul>
+                        <li>
+                            <i class="bi bi-telephone-fill"></i>
+                            <a href="tel:987654321">987654321</a>
+                        </li>
+                        <li>
+                            <i class="bi bi-whatsapp"></i>
+                            <a href="https://wa.me/51987654321" target="_blank" rel="noopener noreferrer">987654321</a>
+                        </li>
+                        <li>
+                            <i class="bi bi-envelope-fill"></i>
+                            <a href="mailto:contacto@iebillinghurst.edu.pe">contacto@iebillinghurst.edu.pe</a>
+                        </li>
+                        <li>
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <span>Av Miramar 595, Barranca 15169</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer-copy">
+        <div class="container">
+            <p>Copyright© 2026 I.E. Guillermo E. Billinghurst / <span>Todos los Derechos Reservados</span></p>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

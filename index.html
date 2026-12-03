@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I.E. Guillermo E. Billinghurst</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/png" href="assets/img/logo.png">
+</head>
+<body class="is-home">
+<header class="site-header" id="siteHeader">
+    <!-- Menú del inicio (transparente sobre el hero) -->
+    <nav class="nav-top navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+                <img src="assets/img/logo.png" alt="Escudo I.E. Guillermo E. Billinghurst" class="brand-logo-top">
+                <span class="brand-text-top">
+                    <strong>I.E. Guillermo E. Billinghurst</strong>
+                    <small>Barranca</small>
+                </span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavTop" aria-controls="mainNavTop" aria-expanded="false" aria-label="Menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavTop">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#nosotros" role="button" data-bs-toggle="dropdown" aria-expanded="false">Nosotros</a>
+                        <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end">
+                            <li><a class="dropdown-item" href="pages/quienes-somos.html">¿Quiénes somos?</a></li>
+                            <li><a class="dropdown-item" href="pages/vision-mision.html">Visión y Misión</a></li>
+                            <li><a class="dropdown-item" href="pages/ubicacion.html">Ubicación</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#infraestructura">Infraestructura</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#noticias">Servicios</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#academicaTop" id="academicaToggleTop" role="button" data-bs-toggle="dropdown" aria-expanded="false" aria-controls="academicaMenuTop">Área académica</a>
+                        <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end" id="academicaMenuTop" aria-labelledby="academicaToggleTop">
+                            <li><a class="dropdown-item" href="pages/area-academica.html#area-administrativa">Área Administrativa</a></li>
+                            <li><a class="dropdown-item" href="pages/cursos-academicos.html">Cursos académicos</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contáctenos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Barra fija (solo al bajar) -->
+    <div class="nav-sticky">
+        <div class="brand-bar">
+            <div class="container d-flex align-items-center justify-content-between">
+                <a class="brand-link d-flex align-items-center gap-2" href="index.html">
+                    <img src="assets/img/logo.png" alt="Escudo institucional" class="brand-logo">
+                    <span class="brand-text">I.E. Guillermo E. Billinghurst</span>
+                </a>
+                <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavSticky" aria-controls="mainNavSticky" aria-expanded="false" aria-label="Menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+        </div>
+        <nav class="menu-bar navbar navbar-expand-lg navbar-dark p-0">
+            <div class="container">
+                <div class="collapse navbar-collapse" id="mainNavSticky">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#nosotros" role="button" data-bs-toggle="dropdown" aria-expanded="false">Nosotros</a>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="pages/quienes-somos.html">¿Quiénes somos?</a></li>
+                                <li><a class="dropdown-item" href="pages/vision-mision.html">Visión y Misión</a></li>
+                                <li><a class="dropdown-item" href="pages/ubicacion.html">Ubicación</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="#infraestructura">Infraestructura</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#noticias">Servicios</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#academicaSticky" id="academicaToggleSticky" role="button" data-bs-toggle="dropdown" aria-expanded="false" aria-controls="academicaMenuSticky">Área académica</a>
+                            <ul class="dropdown-menu dropdown-menu-end" id="academicaMenuSticky" aria-labelledby="academicaToggleSticky">
+                                <li><a class="dropdown-item" href="pages/area-academica.html#area-administrativa">Área Administrativa</a></li>
+                                <li><a class="dropdown-item" href="pages/cursos-academicos.html">Cursos académicos</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="contacto.html">Contáctenos</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <img class="hero-photo" src="assets/img/hero.png" width="2312" height="1408" alt="Fachada de la I.E. Guillermo E. Billinghurst">
+    <div class="container hero-inner">
+        <div class="row align-items-end">
+            <div class="col-lg-7">
+                <p class="hero-kicker mb-2">Institución educativa · Barranca</p>
+                <h1 class="hero-title">I.E. Guillermo E. Billinghurst</h1>
+                <div class="hero-lead">
+                    <span class="quote-mark">“</span>
+                    <p>Donde hay un barranquino, late un corazón billinghurino</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="hero-dock">
+        <div class="container">
+            <div class="hero-dock-inner">
+                <h2 class="experiencias-title mb-0"><span>Experiencias</span> Billinghurianas</h2>
+                <p class="experiencias-sub mb-0">Lo que viven nuestros estudiantes en la I.E. Billinghurst</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="experiencias" id="experiencias">
+    <div class="container">
+        <div class="experiencias-panel reveal">
+            <div id="expCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5500">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row align-items-center g-4 exp-slide">
+                            <div class="col-lg-5">
+                                <div class="hex-cluster">
+                                    <svg class="hex-outline hex-outline-a" viewBox="0 0 100 115" aria-hidden="true">
+                                        <polygon points="50,4 96,28 96,87 50,111 4,87 4,28" fill="none" stroke="#519957" stroke-width="2.2"/>
+                                    </svg>
+                                    <svg class="hex-outline hex-outline-b" viewBox="0 0 100 115" aria-hidden="true">
+                                        <polygon points="50,4 96,28 96,87 50,111 4,87 4,28" fill="none" stroke="#ff9b5d" stroke-width="2.2"/>
+                                    </svg>
+                                    <div class="hex-frame">
+                                        <span class="hex-shape" aria-hidden="true"></span>
+                                        <div class="hex-inner">
+                                            <img class="hex-aula" src="assets/img/710516883_3164237367098108_6959315699435483927_n.jpg" alt="">
+                                            <img class="hex-kid" src="assets/img/1ra.png" alt="Estudiante billinghurino">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <div class="exp-text">
+                                    <h3>Maria Contreras</h3>
+                                    <p class="exp-role">2do grado de secundaria</p>
+                                    <span class="exp-quote-icon" aria-hidden="true">“</span>
+                                    <p class="exp-quote">Escogí la I.E. Billinghurst porque queda cerca de mi casa, mis padres consideraron que es un buen colegio y porque aquí puedo aprender y prepararme para mi futuro. Además, me gusta compartir con mis compañeros y profesores.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row align-items-center g-4 exp-slide">
+                            <div class="col-lg-5">
+                                <div class="hex-cluster">
+                                    <svg class="hex-outline hex-outline-a" viewBox="0 0 100 115" aria-hidden="true">
+                                        <polygon points="50,4 96,28 96,87 50,111 4,87 4,28" fill="none" stroke="#519957" stroke-width="2.2"/>
+                                    </svg>
+                                    <svg class="hex-outline hex-outline-b" viewBox="0 0 100 115" aria-hidden="true">
+                                        <polygon points="50,4 96,28 96,87 50,111 4,87 4,28" fill="none" stroke="#ff9b5d" stroke-width="2.2"/>
+                                    </svg>
+                                    <div class="hex-frame">
+                                        <span class="hex-shape" aria-hidden="true"></span>
+                                        <div class="hex-inner">
+                                            <img class="hex-aula" src="assets/img/niño2.jpg" alt="">
+                                            <img class="hex-kid" src="assets/img/niño2.jpg" alt="Estudiante billinghurino">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <div class="exp-text">
+                                    <h3>Cesar Paredes</h3>
+                                    <p class="exp-role">1er grado de secundaria</p>
+                                    <span class="exp-quote-icon" aria-hidden="true">“</span>
+                                    <p class="exp-quote">Mi experiencia en el Billinghurst ha sido muy buena. He aprendido muchas cosas y también he podido compartir buenos momentos con mis compañeros y profesores.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row align-items-center g-4 exp-slide">
+                            <div class="col-lg-5">
+                                <div class="hex-cluster">
+                                    <svg class="hex-outline hex-outline-a" viewBox="0 0 100 115" aria-hidden="true">
+                                        <polygon points="50,4 96,28 96,87 50,111 4,87 4,28" fill="none" stroke="#519957" stroke-width="2.2"/>
+                                    </svg>
+                                    <svg class="hex-outline hex-outline-b" viewBox="0 0 100 115" aria-hidden="true">
+                                        <polygon points="50,4 96,28 96,87 50,111 4,87 4,28" fill="none" stroke="#ff9b5d" stroke-width="2.2"/>
+                                    </svg>
+                                    <div class="hex-frame">
+                                        <span class="hex-shape" aria-hidden="true"></span>
+                                        <div class="hex-inner">
+                                            <img class="hex-aula" src="assets/img/aula.png" alt="">
+                                            <img class="hex-kid" src="assets/img/wspniña.jpg" alt="Estudiante billinghurino">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <div class="exp-text">
+                                    <h3>Carolina Quintero</h3>
+                                    <p class="exp-role">1er grado de secundaria</p>
+                                    <span class="exp-quote-icon" aria-hidden="true">“</span>
+                                    <p class="exp-quote">Me siento orgullosa de pertenecer a esta institución porque he encontrado buenos amigos y profesores que nos enseñan no solo conocimientos, sino también valores.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev exp-arrow" type="button" data-bs-target="#expCarousel" data-bs-slide="prev">
+                    <i class="bi bi-chevron-left"></i>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next exp-arrow" type="button" data-bs-target="#expCarousel" data-bs-slide="next">
+                    <i class="bi bi-chevron-right"></i>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="impacto" id="impacto">
+    <div class="impacto-shell reveal">
+        <div class="row g-0 impacto-row">
+            <div class="col-lg-4 impacto-copy">
+                <p class="impacto-kicker">Nuestros logros</p>
+                <h2>Información que nos respalda como institución educativa</h2>
+                <p class="impacto-lead">Esta es la manera en la que marcamos la diferencia</p>
+            </div>
+            <div class="col-lg-8 impacto-panel">
+                <div class="impacto-panel-inner">
+                    <div class="row g-3">
+                        <div class="col-6 col-md-6">
+                            <article class="impacto-card">
+                                <i class="bi bi-trophy"></i>
+                                <h3>Top 1° en Desfiles Cívicos Escolares (Tetracampeón provincial)</h3>
+                                <p></p>
+                            </article>
+                        </div>
+                        <div class="col-6 col-md-6">
+                            <article class="impacto-card">
+                                <i class="bi bi-award"></i>
+                                <h3>Top 1° en Fútbol Masculino (Campeones UGEL 16 - JEDPA).</h3>
+                                <p></p>
+                            </article>
+                        </div>
+                        <div class="col-6 col-md-6">
+                            <article class="impacto-card">
+                                <i class="bi bi-people"></i>
+                                <h3>Top 1° en Innovación y Talleres Técnicos Industriales.</h3>
+                                <p></p>
+                            </article>
+                        </div>
+                        <div class="col-6 col-md-6">
+                            <article class="impacto-card">
+                                <i class="bi bi-mortarboard"></i>
+                                <h3>Top 1° en Competencias Académicas y Podio Nacional ONEM.</h3>
+                                <p></p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="section-divider" aria-hidden="true">
+    <span></span>
+    <i class="bi bi-hexagon-fill"></i>
+    <span></span>
+</div>
+
+<section class="noticias-block" id="noticias">
+    <div class="container">
+        <div class="noticias-group reveal">
+            <div class="d-flex justify-content-between align-items-end mb-3 flex-wrap gap-2">
+                <h2 class="noticias-heading mb-0">Noticias</h2>
+                <a class="noticias-more" href="pages/noticias.html">Ver más <i class="bi bi-arrow-right"></i></a>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <article class="news-card">
+                        <a href="pages/noticias.html" class="news-media">
+                            <img src="assets/img/noticia-conocimientos.png" alt="Concurso de conocimientos">
+                        </a>
+                        <div class="news-body">
+                            <time datetime="2026-08-15">15 AGO 2026</time>
+                            <h3><a href="pages/noticias.html">Concurso de conocimientos</a></h3>
+                            <a class="news-leer" href="pages/noticias.html">Leer <i class="bi bi-chevron-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="news-card">
+                        <a href="pages/noticias.html" class="news-media">
+                            <img src="assets/img/deport.jpg" alt="Evento deportivo">
+                        </a>
+                        <div class="news-body">
+                            <time datetime="2026-08-01">1 AGO 2026</time>
+                            <h3><a href="pages/noticias.html">Evento Deportivo</a></h3>
+                            <a class="news-leer" href="pages/noticias.html">Leer <i class="bi bi-chevron-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="news-card">
+                        <a href="pages/noticias.html" class="news-media">
+                            <img src="assets/img/innovacion.jpg" alt="Feria de innovación">
+                        </a>
+                        <div class="news-body">
+                            <time datetime="2026-09-11">11 SEP 2026</time>
+                            <h3><a href="pages/noticias.html">Feria de innovación</a></h3>
+                            <a class="news-leer" href="pages/noticias.html">Leer <i class="bi bi-chevron-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+
+        <div class="noticias-group reveal mt-5">
+            <div class="d-flex justify-content-between align-items-end mb-3 flex-wrap gap-2">
+                <h2 class="noticias-heading mb-0">Comunicados</h2>
+                <a class="noticias-more" href="pages/noticias.html">Ver más <i class="bi bi-arrow-right"></i></a>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <article class="news-card">
+                        <a href="pages/noticias.html" class="news-media">
+                            <img src="assets/img/reu.jpg" alt="Reunión de padres">
+                        </a>
+                        <div class="news-body">
+                            <time datetime="2026-08-25">25 AGO 2026</time>
+                            <h3><a href="pages/noticias.html">Reunión de padres</a></h3>
+                            <a class="news-leer" href="pages/noticias.html">Leer <i class="bi bi-chevron-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="news-card">
+                        <a href="pages/noticias.html" class="news-media">
+                            <img src="assets/img/faena.jpg" alt="Faena de padres">
+                        </a>
+                        <div class="news-body">
+                            <time datetime="2026-10-01">1 OCT 2026</time>
+                            <h3><a href="pages/noticias.html">Faena de padres</a></h3>
+                            <a class="news-leer" href="pages/noticias.html">Leer <i class="bi bi-chevron-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="news-card">
+                        <a href="pages/noticias.html" class="news-media">
+                            <img src="assets/img/desfile.jpg" alt="Desfile escolar">
+                        </a>
+                        <div class="news-body">
+                            <time datetime="2026-07-28">28 JUL 2026</time>
+                            <h3><a href="pages/noticias.html">Desfile Escolar</a></h3>
+                            <a class="news-leer" href="pages/noticias.html">Leer <i class="bi bi-chevron-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="section-divider" aria-hidden="true">
+    <span></span>
+    <i class="bi bi-hexagon-fill"></i>
+    <span></span>
+</div>
+
+<section class="motivos" id="motivos">
+    <div class="container">
+        <h2 class="motivos-title reveal">
+            <span class="motivos-num" aria-hidden="true">4</span>
+            <span class="motivos-title-text">Motivos del por qué debes ser un Billinghuriano</span>
+        </h2>
+
+        <div class="motivos-grid">
+            <div class="motivo-scene reveal">
+                <button type="button" class="motivo-card" aria-expanded="false" aria-label="Infraestructura de calidad. Ver concepto.">
+                    <span class="motivo-face motivo-front">
+                        <img src="assets/img/in1.jpg" alt="">
+                        <span class="motivo-front-shade"></span>
+                        <span class="motivo-front-title">Infraestructura de calidad</span>
+                    </span>
+                    <span class="motivo-face motivo-back">
+                        <span class="motivo-back-inner">
+                            <strong>Espacios que inspiran</strong>
+                            <p>Pabellones, laboratorios y áreas comunes pensados para el aprendizaje diario, con un campus ordenado, seguro y con orgullo institucional.</p>
+                            <span class="motivo-back-hint">Toca para volver</span>
+                        </span>
+                    </span>
+                </button>
+            </div>
+
+            <div class="motivo-scene reveal">
+                <button type="button" class="motivo-card" aria-expanded="false" aria-label="Turnos de mañana y tarde. Ver concepto.">
+                    <span class="motivo-face motivo-front">
+                        <img src="assets/img/Nosotros.png" alt="">
+                        <span class="motivo-front-shade"></span>
+                        <span class="motivo-front-title">Turnos de mañana y tarde</span>
+                    </span>
+                    <span class="motivo-face motivo-back">
+                        <span class="motivo-back-inner">
+                            <strong>Jornadas que se adaptan</strong>
+                            <p>Dos turnos para que más estudiantes de Barranca puedan estudiar en la institución, respetando el ritmo de cada familia.</p>
+                            <span class="motivo-back-hint">Toca para volver</span>
+                        </span>
+                    </span>
+                </button>
+            </div>
+
+            <div class="motivo-scene reveal">
+                <button type="button" class="motivo-card" aria-expanded="false" aria-label="Aulas con modernos equipos. Ver concepto.">
+                    <span class="motivo-face motivo-front">
+                        <img src="assets/img/calidad.jpg" alt="">
+                        <span class="motivo-front-shade"></span>
+                        <span class="motivo-front-title">Aulas con modernos equipos</span>
+                    </span>
+                    <span class="motivo-face motivo-back">
+                        <span class="motivo-back-inner">
+                            <strong>Aprender haciendo</strong>
+                            <p>Salones y laboratorios con equipos para ciencias, cómputo y experiencias prácticas. La tecnología acompaña la clase; el estudiante es el centro.</p>
+                            <span class="motivo-back-hint">Toca para volver</span>
+                        </span>
+                    </span>
+                </button>
+            </div>
+
+            <div class="motivo-scene reveal">
+                <button type="button" class="motivo-card" aria-expanded="false" aria-label="Buen porcentaje de ingreso a la universidad. Ver concepto.">
+                    <span class="motivo-face motivo-front">
+                        <img src="assets/img/ppuesto.jpg" alt="">
+                        <span class="motivo-front-shade"></span>
+                        <span class="motivo-front-title">Primeros puestos en concursos</span>
+                    </span>
+                    <span class="motivo-face motivo-back">
+                        <span class="motivo-back-inner">
+                            <strong>Camino a la universidad</strong>
+                            <p>Acompañamiento académico y vocacional para que el egresado billinghurino llegue a la educación superior con bases sólidas y disciplina.</p>
+                            <span class="motivo-back-hint">Toca para volver</span>
+                        </span>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="infraestructura" id="infraestructura">
+    <div class="container">
+        <div class="infra-heading">
+            <p class="infra-kicker">Espacios para aprender y crear</p>
+            <h2>Ambientes que impulsan el talento billinghurino</h2>
+            <p>Conoce los espacios donde nuestros estudiantes convierten la curiosidad, la práctica y la tecnología en nuevas oportunidades.</p>
+        </div>
+
+        <div id="infraCarousel" class="carousel slide infra-carousel" data-bs-ride="carousel" data-bs-interval="6000">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#infraCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Aula de innovación"></button>
+                <button type="button" data-bs-target="#infraCarousel" data-bs-slide-to="1" aria-label="Industrias alimentarias"></button>
+                <button type="button" data-bs-target="#infraCarousel" data-bs-slide-to="2" aria-label="Aula de computación"></button>
+                <button type="button" data-bs-target="#infraCarousel" data-bs-slide-to="3" aria-label="Laboratorio de fabricación digital"></button>
+                <button type="button" data-bs-target="#infraCarousel" data-bs-slide-to="4" aria-label="Laboratorio de producción"></button>
+                <button type="button" data-bs-target="#infraCarousel" data-bs-slide-to="5" aria-label="Edificio institucional"></button>
+                <button type="button" data-bs-target="#infraCarousel" data-bs-slide-to="6" aria-label="Acceso principal"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="row g-0 infra-slide align-items-stretch">
+                        <div class="col-md-7">
+                            <img class="w-100 infra-slide-image" src="assets/img/mecanica.jpg" alt="Estudiantes y docentes en el aula de mecanica automotriz">
+                        </div>
+                        <div class="col-md-5">
+                            <div class="infra-slide-copy">
+                                <span class="infra-slide-number">01 / 07</span>
+                                <h3>Mecanica Automotriz</h3>
+                                <p>Espacio equipado para desarrollar prácticas de mantenimiento, reparación y diagnóstico de vehículos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="row g-0 infra-slide align-items-stretch">
+                        <div class="col-md-7">
+                            <img class="w-100 infra-slide-image" src="assets/img/industrias.jpg" alt="Estudiantes conociendo el aula de industrias alimentarias">
+                        </div>
+                        <div class="col-md-5">
+                            <div class="infra-slide-copy">
+                                <span class="infra-slide-number">02 / 07</span>
+                                <h3>Industrias alimentarias</h3>
+                                <p>La formación práctica conecta el conocimiento con la creatividad, la producción y el emprendimiento.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="row g-0 infra-slide align-items-stretch">
+                        <div class="col-md-7">
+                            <img class="w-100 infra-slide-image" src="assets/img/cyi.jpg" alt="Estudiantes en el aula de computación">
+                        </div>
+                        <div class="col-md-5">
+                            <div class="infra-slide-copy">
+                                <span class="infra-slide-number">03 / 07</span>
+                                <h3>Computación e informática</h3>
+                                <p>Herramientas digitales para fortalecer las competencias que nuestros estudiantes necesitan hoy y mañana.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="row g-0 infra-slide align-items-stretch">
+                        <div class="col-md-7">
+                            <img class="w-100 infra-slide-image" src="assets/img/ebanisteria.jpg" alt="Equipos del laboratorio de fabricación digital">
+                        </div>
+                        <div class="col-md-5">
+                            <div class="infra-slide-copy">
+                                <span class="infra-slide-number">04 / 07</span>
+                                <h3>Soldadura</h3>
+                                <p>Espacio destinado a prácticas de soldadura, corte y unión de materiales metálicos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="row g-0 infra-slide align-items-stretch">
+                        <div class="col-md-7">
+                            <img class="w-100 infra-slide-image" src="assets/img/talleres.jpg" alt="Equipamiento del laboratorio de producción">
+                        </div>
+                        <div class="col-md-5">
+                            <div class="infra-slide-copy">
+                                <span class="infra-slide-number">05 / 07</span>
+                                <h3>Talleres</h3>
+                                <p>Espacios destinados al aprendizaje práctico y desarrollo de habilidades técnicas en diferentes especialidades.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="row g-0 infra-slide align-items-stretch">
+                        <div class="col-md-7">
+                            <img class="w-100 infra-slide-image" src="assets/img/antisismico.jpg" alt="Edificio institucional de la I.E. Guillermo E. Billinghurst">
+                        </div>
+                        <div class="col-md-5">
+                            <div class="infra-slide-copy">
+                                <span class="infra-slide-number">06 / 07</span>
+                                <h3>Edificio institucional antisismica</h3>
+                                <p>Área de la institución diseñada para brindar mayor seguridad y resistencia ante posibles movimientos sísmicos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="row g-0 infra-slide align-items-stretch">
+                        <div class="col-md-7">
+                            <img class="w-100 infra-slide-image" src="assets/img/psicologos.jpg" alt="Psicólogos en la I.E. Guillermo E. Billinghurst">
+                        </div>
+                        <div class="col-md-5">
+                            <div class="infra-slide-copy">
+                                <span class="infra-slide-number">07 / 07</span>
+                                <h3>Psicologos</h3>
+                                <p>Brinda orientación y apoyo emocional a los estudiantes.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#infraCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#infraCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="footer-main">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="assets/img/logo.png" alt="Escudo I.E. Guillermo E. Billinghurst" class="footer-logo">
+                    <p>I.E. Guillermo E. Billinghurst</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contactanos:</h3>
+                    <ul>
+                        <li>
+                            <i class="bi bi-telephone-fill"></i>
+                            <a href="tel:987654321">987654321</a>
+                        </li>
+                        <li>
+                            <i class="bi bi-whatsapp"></i>
+                            <a href="https://wa.me/51987654321" target="_blank" rel="noopener noreferrer">987654321</a>
+                        </li>
+                        <li>
+                            <i class="bi bi-envelope-fill"></i>
+                            <a href="mailto:ie.billinghurst.edu.pe">ie.billinghurst.edu.pe</a>
+                        </li>
+                        <li>
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <span>Av Miramar 595, Barranca 15169</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer-copy">
+        <div class="container">
+            <p>Copyright© 2026 I.E. Guillermo E. Billinghurst / <span>Todos los Derechos Reservados</span></p>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
